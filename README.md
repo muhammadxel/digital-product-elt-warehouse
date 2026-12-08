@@ -4,7 +4,7 @@ An end-to-end, containerized **Data Engineering & Applied AI pipeline** built wi
 
 ## 🗺️ System Architecture (Medallion ELT Pipeline)
 
-![Digital Product ELT Warehouse Architecture](./architecture_diagram.png)
+![Digital Product ELT Warehouse Architecture](./architecture_diagram.png.jpeg)
 
 ```mermaid
 flowchart LR
