@@ -4,6 +4,8 @@ An end-to-end, containerized **Data Engineering & Applied AI pipeline** built wi
 
 ## 🗺️ System Architecture (Medallion ELT Pipeline)
 
+![Digital Product ELT Warehouse Architecture](./architecture_diagram.png)
+
 ```mermaid
 flowchart LR
     A[Raw Ad Spend, UTM Events & Orders] -->|Python Idempotent Upserts| B[(PostgreSQL: Bronze Layer)]
